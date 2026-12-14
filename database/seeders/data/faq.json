@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Bagaimana cara mendapatkan akun email kampus?",
+    "jawaban": "Mahasiswa baru mendapat akun email kampus secara otomatis setelah registrasi. Panduan aktivasi tersedia di halaman Download.",
+    "kategori": "Akun dan Email",
+    "urutan": 1
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Saya lupa kata sandi email kampus. Apa yang harus dilakukan?",
+    "jawaban": "Gunakan fitur lupa kata sandi pada halaman login email. Jika tidak berhasil, hubungi helpdesk resmi UPA TIK.",
+    "kategori": "Akun dan Email",
+    "urutan": 2
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Bagaimana cara terhubung ke WiFi kampus?",
+    "jawaban": "Pilih jaringan WiFi kampus, lalu masuk menggunakan akun sivitas. Panduan lengkap ada di halaman Download kategori Panduan.",
+    "kategori": "Jaringan",
+    "urutan": 1
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Apakah saya bisa mengakses sistem kampus dari luar kampus?",
+    "jawaban": "Sebagian besar sistem dapat diakses dari mana saja. Untuk sistem internal, gunakan VPN kampus.",
+    "kategori": "Jaringan",
+    "urutan": 2
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Bagaimana cara mendapatkan lisensi Microsoft 365?",
+    "jawaban": "Masuk ke office.com menggunakan akun email kampus. Lisensi aktif otomatis untuk sivitas aktif.",
+    "kategori": "Perangkat Lunak",
+    "urutan": 1
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Sistem yang saya pakai tidak dikelola UPA TIK. Ke mana saya harus menghubungi?",
+    "jawaban": "Lihat halaman Sistem. Setiap sistem mencantumkan status kelola. Untuk sistem yang bukan tanggung jawab UPA TIK, hubungi unit pemilik sistem.",
+    "kategori": "Umum",
+    "urutan": 1
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Di mana saya bisa melaporkan gangguan layanan?",
+    "jawaban": "Laporan gangguan dan permohonan layanan disampaikan lewat helpdesk resmi UPA TIK, bukan melalui website ini.",
+    "kategori": "Umum",
+    "urutan": 2
+  }
+]

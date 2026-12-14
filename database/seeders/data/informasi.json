@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "slug": "pemeliharaan-server-sion-akhir-desember",
+    "judul": "Jadwal Pemeliharaan Server SION Akhir Desember",
+    "tipe": "pengumuman",
+    "thumbnail": null,
+    "tanggal_publish": "2026-12-10",
+    "konten": "<p>Dalam rangka peningkatan kinerja, server SION akan menjalani pemeliharaan terjadwal. Selama pemeliharaan, SION tidak dapat diakses sementara.</p><h2>Waktu pelaksanaan</h2><ul><li>Sabtu, 26 Desember 2026, pukul 20.00–24.00 WITA</li><li>Minggu, 27 Desember 2026, pukul 08.00–12.00 WITA</li></ul><p>Mahasiswa dan dosen disarankan menyelesaikan pengisian data sebelum jadwal tersebut. Terima kasih atas pengertiannya.</p>"
+  },
+  {
+    "id": 2,
+    "slug": "pelatihan-e-learning-dosen-semester-genap",
+    "judul": "Pelatihan E-Learning bagi Dosen Menjelang Semester Genap",
+    "tipe": "berita",
+    "thumbnail": null,
+    "tanggal_publish": "2026-12-03",
+    "konten": "<p>UPA TIK menyelenggarakan pelatihan penggunaan E-Learning bagi dosen di Laboratorium Komputer. Materi mencakup pembuatan kelas, pengelolaan tugas, kuis, dan rekap nilai.</p><blockquote>Kelas daring yang tertata membantu mahasiswa mengikuti perkuliahan dengan lebih teratur.</blockquote><p>Panduan lengkap tersedia di halaman <strong>Download</strong> dengan judul <em>Prosedur Penggunaan E-Learning bagi Dosen</em>.</p>"
+  },
+  {
+    "id": 3,
+    "slug": "sintara-versi-baru-untuk-tugas-akhir",
+    "judul": "SINTARA Versi Baru untuk Pengajuan Tugas Akhir",
+    "tipe": "pengumuman",
+    "thumbnail": null,
+    "tanggal_publish": "2026-11-24",
+    "konten": "<p>SINTARA (Sistem Informasi Tugas Akhir Terintegrasi) kini hadir dengan tampilan baru dan alur pengajuan judul yang lebih ringkas.</p><h2>Yang berubah</h2><ol><li>Pengajuan judul dan pembimbing dalam satu formulir.</li><li>Notifikasi status pengajuan melalui email kampus.</li><li>Riwayat bimbingan dapat diunduh dalam format PDF.</li></ol><p>Panduan bagi mahasiswa dan dosen tersedia di halaman Download.</p>"
+  },
+  {
+    "id": 4,
+    "slug": "sosialisasi-sipol-untuk-unit-kerja",
+    "judul": "Sosialisasi SIPOL untuk Admin dan PIC Unit Kerja",
+    "tipe": "berita",
+    "thumbnail": null,
+    "tanggal_publish": "2026-11-12",
+    "konten": "<p>UPA TIK mengadakan sosialisasi penggunaan SIPOL (Sistem Pengaduan Online) bagi admin dan PIC dari setiap unit kerja. Peserta mempraktikkan alur menerima, menindaklanjuti, dan menutup pengaduan.</p>"
+  },
+  {
+    "id": 5,
+    "slug": "peningkatan-bandwidth-internet-kampus",
+    "judul": "Peningkatan Kapasitas Internet Kampus",
+    "tipe": "berita",
+    "thumbnail": null,
+    "tanggal_publish": "2026-10-28",
+    "konten": "<p>Divisi Sistem dan Jaringan menyelesaikan peningkatan kapasitas jaringan internet kampus. Peningkatan ini diharapkan membuat akses sistem informasi dan pembelajaran daring lebih stabil, terutama pada jam sibuk.</p><p>Bila menemui gangguan jaringan, sampaikan melalui kanal resmi di halaman <strong>Kontak</strong>.</p>"
+  },
+  {
+    "id": 6,
+    "slug": "batas-pengisian-krs-melalui-sion",
+    "judul": "Batas Pengisian KRS melalui SION",
+    "tipe": "pengumuman",
+    "thumbnail": null,
+    "tanggal_publish": "2026-10-15",
+    "konten": "<p>Mahasiswa diingatkan untuk menyelesaikan pengisian KRS melalui SION sebelum batas waktu yang ditetapkan bagian akademik. Pastikan akun SION dapat digunakan dan kata sandi tersimpan dengan aman.</p>"
+  },
+  {
+    "id": 7,
+    "slug": "workshop-pengembangan-aplikasi-mobile",
+    "judul": "Workshop Pengembangan Aplikasi Mobile untuk Staf",
+    "tipe": "berita",
+    "thumbnail": null,
+    "tanggal_publish": "2026-09-30",
+    "konten": "<p>Tim Divisi Sistem Informasi mengikuti workshop internal pengembangan aplikasi mobile. Hasil workshop akan dipakai untuk mengembangkan versi mobile layanan kampus.</p>"
+  },
+  {
+    "id": 8,
+    "slug": "e-office-wajib-untuk-surat-tugas",
+    "judul": "E-Office Digunakan untuk Pengajuan Surat Tugas",
+    "tipe": "pengumuman",
+    "thumbnail": null,
+    "tanggal_publish": "2026-09-08",
+    "konten": "<p>Pengajuan surat keputusan dan surat tugas dilakukan melalui E-Office. Unit kerja yang belum memiliki akun dapat menghubungi UPA TIK.</p><ul><li>Akses: eoffice.pnb.ac.id</li><li>Panduan: <em>Prosedur Penggunaan E-Office</em> di halaman Download</li></ul>"
+  },
+  {
+    "id": 9,
+    "slug": "pendampingan-sirangga-penyusunan-anggaran",
+    "judul": "Pendampingan SIRANGGA untuk Penyusunan Anggaran",
+    "tipe": "berita",
+    "thumbnail": null,
+    "tanggal_publish": "2026-08-20",
+    "konten": "<p>UPA TIK mendampingi unit kerja dalam memakai SIRANGGA untuk perencanaan anggaran dan pengajuan proposal kegiatan tahun berikutnya.</p>"
+  },
+  {
+    "id": 10,
+    "slug": "pembaruan-perangkat-laboratorium-komputer",
+    "judul": "Pembaruan Perangkat Laboratorium Komputer",
+    "tipe": "berita",
+    "thumbnail": null,
+    "tanggal_publish": "2026-07-14",
+    "konten": "<p>Sebagian perangkat di Laboratorium Komputer telah diperbarui. Peminjaman ruang laboratorium tetap mengikuti <em>Prosedur Pemakaian Ruang Laboratorium Komputer</em>.</p>"
+  },
+  {
+    "id": 11,
+    "slug": "pendaftaran-jalur-mandiri-2026-lewat-sion",
+    "judul": "Pendaftaran Jalur Mandiri 2026 melalui SION",
+    "tipe": "pengumuman",
+    "thumbnail": null,
+    "tanggal_publish": "2026-06-02",
+    "konten": "<p>Pendaftaran mahasiswa baru jalur mandiri 2026 dilakukan melalui SION. Tata cara pendaftaran dapat diunduh di halaman Download.</p>"
+  }
+]

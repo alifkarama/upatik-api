@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "slug": "infrastruktur-dan-jaringan",
+    "nama": "Infrastruktur & Jaringan",
+    "deskripsi": "Pengelolaan dan pemeliharaan jaringan internet kampus, server, dan fasilitas lab komputer."
+  },
+  {
+    "id": 2,
+    "slug": "aplikasi-website",
+    "nama": "Aplikasi Website",
+    "deskripsi": "Pengembangan sistem informasi berbasis web untuk berbagai kebutuhan akademik."
+  },
+  {
+    "id": 3,
+    "slug": "aplikasi-mobile",
+    "nama": "Aplikasi Mobile",
+    "deskripsi": "Inovasi aplikasi berbasis Android dan Desktop untuk kemudahan akses informasi."
+  }
+]

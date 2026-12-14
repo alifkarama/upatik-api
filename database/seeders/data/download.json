@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "judul": "Prosedur Pemakaian Ruang Laboratorium Komputer",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/1748253562-1765253002.pdf",
+    "file_size": 80069,
+    "updated_at": "2025-12-16"
+  },
+  {
+    "id": 2,
+    "judul": "Prosedur Pengaduan Masyarakat melalui SIPOL",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/buku-panduan-admin-dan-pic-sipol-web-versi-2-2-1778912729.pdf",
+    "file_size": 1029362,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 3,
+    "judul": "Prosedur Penggunaan E-Learning bagi Mahasiswa",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/panduan-elearning-mahasiswa-1778913022.pdf",
+    "file_size": 1352476,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 4,
+    "judul": "Prosedur Penggunaan E-Learning bagi Dosen",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/panduang-elearning-dosen-1778913076.pdf",
+    "file_size": 593776,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 5,
+    "judul": "Prosedur Penggunaan E-Office",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/panduang-mobile-e-office-1778913193.pdf",
+    "file_size": 1987552,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 6,
+    "judul": "Prosedur Penggunaan SION bagi Mahasiswa",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/user-manual-sion-untuk-mahasiswa-1778913412.pdf",
+    "file_size": 2714174,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 7,
+    "judul": "Prosedur Penggunaan Sistem Monitoring Perkuliahan",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/panduan-monitoring-kuliah-1778913495.pdf",
+    "file_size": 1046926,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 8,
+    "judul": "Prosedur Penggunaan SINTARA bagi Mahasiswa",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/panduan-sintara-mahasiswa-1778913683.pdf",
+    "file_size": 832411,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 9,
+    "judul": "Prosedur Penggunaan SINTARA bagi Dosen",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/panduan-sintara-dosen-1778913915.pdf",
+    "file_size": 1156006,
+    "updated_at": "2026-05-16"
+  },
+  {
+    "id": 10,
+    "judul": "Tata Cara Pendaftaran SION Jalur Mandiri 2026",
+    "kategori": "panduan",
+    "file_url": "https://assets.pnb.ac.id/upatik/akreditasi/tata-cara-pendaftaran-mandiri-2026-1779792282.pdf",
+    "file_size": 1902565,
+    "updated_at": "2026-05-26"
+  }
+]
